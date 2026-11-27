@@ -1,9 +1,9 @@
 # JibJab Blender Rigs
 The stars of the JibJab Electoral Universe have now ascended to the third dimension over 20 years after their Macromedia Flash debut!
 
-[<img src="https://www.cablehare.com/assets/images/misc/jibjab-blender-rigs-tech-demo-thumbnail.png" alt="Watch the Tech Demo" width="640px">](https://www.youtube.com/watch?v=Jt_b8pRpbVQ)
-
 *To download these files, hit Code > Download ZIP.*
+
+[<img src="https://www.cablehare.com/assets/images/misc/jibjab-blender-rigs-tech-demo-thumbnail.png" alt="Watch the Tech Demo" width="640px">](https://www.youtube.com/watch?v=Jt_b8pRpbVQ)
 
 ## Characters
 - George W. Bush

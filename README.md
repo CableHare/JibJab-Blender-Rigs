@@ -8,7 +8,7 @@ The stars of the JibJab Electoral Universe have now ascended to the third dimens
 - John Edwards
 - Howard Dean
 - Bill Clinton
-- Faceless (for custom rigs; see [Swapping Faces](#swapping-faces))
+- Faceless (for custom rigs; see [Custom Rigs](#custom-rigs))
 
 ## Features
 - Fully rigged armature
@@ -16,19 +16,22 @@ The stars of the JibJab Electoral Universe have now ascended to the third dimens
 - IK mechanisms for arms and legs
 - Scream toggle in Dean's jaw bone
 - Side Head toggle in Kerry and Clinton's jaw bone
-- A few accessories (including Kerry's three Purple Hearts, which we couldn't do without)
+- An assortment of accessories (including Kerry's three Purple Hearts, which we couldn't do without)
 
 ## Importing Accessories
 To import accessories (e.g. the Purple Heart medal), import your desired accessory as a Mesh Plane (Image > Mesh Plane). Then, in the Material tab, set Roughness and IOR to 1.0.
 
-## Swapping Faces
-To replace a rig's face with another face (either from the JibJab .swfs or your own image):
+## Custom Rigs
+To make a custom rig with a custom face (either from the JibJab .swfs or your own image):
 - Get the images for the face and the jaw in a .png format
     - Use [FFDec](https://github.com/jindrapetrik/jpexs-decompiler) to decompile JibJab .swfs
 - Upload the face and jaw images to Blender
 - In the Material tab, set Roughness and IOR of both images to 1.0
-- Delete the old head and jaw image from the rig (or use the Faceless rig)
+- Delete the old head and jaw image from the rig you're modifying (or use a copy of the Faceless rig)
 - Parent the face image to the armature's Head bone and the jaw image to the armature's Jaw bone.
+- **IMPORTANT:** In the hands objects, you must create single-user copies of the hand materials! Then, for each hand material, go to the Shading editor, create a single-user copy of the hand image sequence, and edit the Offset driver so that they reference your custom rig's armature.
+
+Sorry in advance for how convoluted it is to make a new rig 😭
 
 ## Things to Note
 - Use Blender 5.2.5 or later to open these files.

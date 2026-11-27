@@ -49,4 +49,4 @@ These rigs are licensed under the [CC BY-NC-SA 4.0 license](https://creativecomm
 
 ## Legal
 These rigs have been released with permission from JibJab cofounder Gregg Spiridellis.
-Check out his website: [spiribros.com](https://www.spiribros.com/))
+Check out his website: [spiribros.com](https://www.spiribros.com/)

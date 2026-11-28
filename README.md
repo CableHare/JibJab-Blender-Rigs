@@ -40,6 +40,7 @@ Sorry in advance for how convoluted it is to make a new rig 😭
 ## Things to Note
 - Use Blender 5.2.5 or later to open these files.
 - You need to know how to use Blender to use these rigs. I don't have time to offer instructions or tutorials beyond what I've written in this README file.
+    - If you're completely new to Blender, check out [this tutorial by RoBuilder](https://www.youtube.com/watch?v=peSv5IT5Ve4) to get you started.
 - Neither I (CableHare) nor JibJab Media Inc. endorse whatever gets made with these files.
 - If you encounter any bugs or issues, please don't hesitate to [email me!](https://cablehare.com/contact)
 

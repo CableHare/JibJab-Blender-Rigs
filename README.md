@@ -5,6 +5,8 @@ The stars of the JibJab Electoral Universe have now ascended to the third dimens
 
 [<img src="https://www.cablehare.com/assets/images/misc/jibjab-blender-rigs-tech-demo-thumbnail.png" alt="Watch the Tech Demo" width="640px">](https://www.youtube.com/watch?v=Jt_b8pRpbVQ)
 
+*PLEASE NOTE: These files are NOT public domain! They are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); see [Licensing](#licensing) for more details.* 
+
 ## Characters
 - George W. Bush
 - Dick Cheney

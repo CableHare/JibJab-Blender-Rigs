@@ -1,0 +1,3 @@
+This rig is used in animations after This Land.
+
+There is no back texture, so most likely reuse the one from This Land if you plan to use this.
